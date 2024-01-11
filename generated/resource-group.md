@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "resource-group" {
-  source = "git::https://github.com/timschill/azure-terraform-modules.git?ref=resource-group/v1.0.0"
+  source = "git::https://github.com/timschill/azure-terraform-modules.git?ref=resource-group/v2.0.0"
   # also any inputs for the module (see below)
 }
 ```
@@ -60,9 +60,14 @@ No modules.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v2.0.0 (2024-01-11)
+* PR [#9](https://github.com/timschill/azure-terraform-modules/pull/9) - feat: added first version of the storage-account module
+```
+added first version of the storage-account module
+```
+
 ## v1.0.0 (2024-01-11)
 * PR [#7](https://github.com/timschill/azure-terraform-modules/pull/7) - feat: first release of resource-group module
 ```
 Added first working version of the resource-group module
 ```
-
