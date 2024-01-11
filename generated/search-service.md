@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "search-service" {
-  source = "git::https://github.com/timschill/azure-terraform-modules.git?ref=search-service/v1.1.0"
+  source = "git::https://github.com/timschill/azure-terraform-modules.git?ref=search-service/v2.0.0"
   # also any inputs for the module (see below)
 }
 ```
@@ -63,6 +63,12 @@ No modules.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v2.0.0 (2024-01-11)
+* PR [#13](https://github.com/timschill/azure-terraform-modules/pull/13) - feat: Added cognitive-account module
+```
+Added first version of the cognitive-account module
+```
+
 ## v1.1.0 (2024-01-11)
 * PR [#12](https://github.com/timschill/azure-terraform-modules/pull/12) - Merge search-service into main
 ```
